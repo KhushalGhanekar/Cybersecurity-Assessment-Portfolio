@@ -63,6 +63,3 @@ A web application security assessment conducted using OWASP ZAP and Wapiti to id
 - HTTP Security Headers
 - Cache-Control Configuration
 
-**Assessment Documentation:**
-
-- [View Assessment Overview](EcoDwell-AI/
