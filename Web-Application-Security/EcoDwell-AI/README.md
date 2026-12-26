@@ -46,7 +46,7 @@ No Critical or High-severity vulnerabilities were identified by the assessment t
 
 See the complete security assessment report:
 
-**[EcoLife AI Security Assessment Report](Assessment-Report.pdf)**
+**[EcoLife AI Security Assessment Report]([Assessment-Report.pdf](https://github.com/KhushalGhanekar/Cybersecurity-Assessment-Portfolio/blob/main/Web-Application-Security/EcoDwell-AI/EcoLife_AI_Security_Assessment_Report.pdf))**
 
 ## 7. Disclaimer
 
